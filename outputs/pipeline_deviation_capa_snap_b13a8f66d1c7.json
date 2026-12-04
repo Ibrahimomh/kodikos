@@ -1,0 +1,73 @@
+{
+  "schema_version": "2.0",
+  "status": "Draft Ready for QA Review",
+  "category": "Quality Investigation & CAPA",
+  "document_type": "DEVIATION_CAPA",
+  "snapshot_id": "snap_b13a8f66d1c7",
+  "pipeline_id": "pipeline_deviation_capa",
+  "output_path": "outputs/pipeline_deviation_capa_snap_b13a8f66d1c7.json",
+  "llm_used": true,
+  "llm_error": null,
+  "spec_records_count": 0,
+  "source_files": [],
+  "document_fields": {
+    "event_category": "Manufacturing Deviation",
+    "batch_number": "PA-2026-088",
+    "discovery_timestamp": "2026-12-05T00:15:00Z",
+    "summary": "Tablet press compression force drifted above 18 kN during run.",
+    "root_cause": null,
+    "corrective_action": null,
+    "preventive_action": null,
+    "investigator_name": null,
+    "investigator_role": null,
+    "investigation_start_date": null,
+    "investigation_close_date": null,
+    "capa_status": null,
+    "quality_reviewer_name": null,
+    "quality_reviewer_approval_date": null,
+    "regulatory_impact_assessment": null
+  },
+  "facts_payload": [
+    {
+      "tool": "alcoa_check",
+      "tool_run_id": "tool_b0610cefbd",
+      "result": {
+        "passed": true,
+        "missing_fields": []
+      }
+    }
+  ],
+  "exceptions": [],
+  "field_completeness": {
+    "expected": 15,
+    "filled": 4,
+    "missing": [
+      "document_fields.root_cause",
+      "document_fields.corrective_action",
+      "document_fields.preventive_action",
+      "document_fields.investigator_name",
+      "document_fields.investigator_role",
+      "document_fields.investigation_start_date",
+      "document_fields.investigation_close_date",
+      "document_fields.capa_status",
+      "document_fields.quality_reviewer_name",
+      "document_fields.quality_reviewer_approval_date",
+      "document_fields.regulatory_impact_assessment"
+    ],
+    "illegible": []
+  },
+  "citations": [
+    {
+      "citation": "[NCI_BDP_SOP_Refs_EM_Training | p.51]",
+      "doc_id": "NCI_BDP_SOP_Refs_EM_Training",
+      "namespace": "2_factory_master_qms",
+      "page": 51,
+      "row_id": null,
+      "score": 0.119,
+      "excerpt": "PROTOCOL NUMBER Building nnn NCI-Frederick (Frederick, MD) Biopharmaceutical Development Program IOPQ-nnn INSTALLATION/OPERATION PERFORMANCE QUALIFICATION PROTOCOL Page 51 of 52 EQUIPMENT IDENTIFICATION NUMBER: nnnnn Effective Date TITLE: H"
+    }
+  ],
+  "verification_passed": true,
+  "draft_markdown": "## Deviation Report\n\n**Event Category**: Manufacturing Deviation [NCI_BDP_SOP_Refs_EM_Training | p.51]\n\n**Batch Number**: PA-2026-088\n\n**Discovery Timestamp**: 2026-12-05T00:15:00Z\n\n**Summary**: Tablet press compression force drifted above 18 kN during run.\n\n**Root Cause**: [MISSING DATA - PHARMACIST INPUT REQUIRED]\n\n**Corrective Action**: [MISSING DATA - PHARMACIST INPUT REQUIRED]\n\n**Preventive Action**: [MISSING DATA - PHARMACIST INPUT REQUIRED]\n\n**Investigator Name**: [MISSING DATA - PHARMACIST INPUT REQUIRED]\n\n**Investigator Role**: [MISSING DATA - PHARMACIST INPUT REQUIRED]\n\n**Investigation Start Date**: [MISSING DATA - PHARMACIST INPUT REQUIRED]\n\n**Investigation Close Date**: [MISSING DATA - PHARMACIST INPUT REQUIRED]\n\n**CAPA Status**: [MISSING DATA - PHARMACIST INPUT REQUIRED]\n\n**Quality Reviewer Name**: [MISSING DATA - PHARMACIST INPUT REQUIRED]\n\n**Quality Reviewer Approval Date**: [MISSING DATA - PHARMACIST INPUT REQUIRED]\n\n**Regulatory Impact Assessment**: [MISSING DATA - PHARMACIST INPUT REQUIRED]",
+  "sign_off_required": true
+}

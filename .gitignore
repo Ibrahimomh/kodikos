@@ -1,0 +1,16 @@
+.env
+.env.*
+*.db
+datasets/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.part
+*.tmp
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+.agent/

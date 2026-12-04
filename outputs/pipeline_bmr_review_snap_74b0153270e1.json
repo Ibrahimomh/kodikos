@@ -1,0 +1,298 @@
+{
+  "schema_version": "2.0",
+  "status": "Draft Blocked - Verification Failed",
+  "category": "Manufacturing & Batch Release",
+  "document_type": "BMR",
+  "snapshot_id": "snap_74b0153270e1",
+  "pipeline_id": "pipeline_bmr_review",
+  "output_path": "outputs/pipeline_bmr_review_snap_74b0153270e1.json",
+  "llm_used": true,
+  "llm_error": null,
+  "spec_records_count": 0,
+  "source_files": [],
+  "document_fields": {
+    "batch_header": {
+      "product_name": "Paracetamol 1000mg Tablet",
+      "strength": null,
+      "dosage_form": null,
+      "description": {
+        "colour": null,
+        "shape": null
+      },
+      "batch_no": "PA-2026-088",
+      "manufacturing_date": null,
+      "expiry_date": null,
+      "batch_size": {
+        "value": 250.0,
+        "unit": "kg"
+      },
+      "approx_tablet_count": null,
+      "packaging": null,
+      "storage_conditions": null,
+      "finished_goods_spec_ref": "PARA-1000"
+    },
+    "mbr_control": {
+      "batch_record_id": null,
+      "revision_no": null,
+      "effective_date": null,
+      "department": "Production",
+      "total_pages": null,
+      "prepared_by": {
+        "role": "Production Manager",
+        "sign": {
+          "name": null,
+          "signature_present": false,
+          "date": null
+        }
+      },
+      "approved_by": {
+        "role": "QA Manager",
+        "sign": {
+          "name": null,
+          "signature_present": false,
+          "date": null
+        }
+      }
+    },
+    "issuance": {
+      "issued_by_qa": {
+        "name": null,
+        "signature_present": false,
+        "date": null
+      },
+      "issued_to_production": {
+        "name": null,
+        "signature_present": false,
+        "date": null
+      }
+    },
+    "reference_sops": [],
+    "raw_materials": [],
+    "equipment": [],
+    "area_clearance": {
+      "room": null,
+      "logbooks_reviewed": null,
+      "cleaning_sop_cited": null,
+      "cleaning_complete_date": null,
+      "equipment_logbook_checks": [],
+      "qa_clearance_sign_affixed": null,
+      "performed_by": {
+        "name": null,
+        "signature_present": false,
+        "date": null
+      },
+      "verified_by": {
+        "name": null,
+        "signature_present": false,
+        "date": null
+      }
+    },
+    "process_steps": [],
+    "environmental_monitoring": {
+      "required": {},
+      "readings": []
+    },
+    "in_process_controls": {
+      "punches_dies_id": null,
+      "tablet_press_speed_no": null,
+      "target_weight_mg": null,
+      "weight_range_mg": null,
+      "stabilisation_discard_count": null,
+      "weight_checks": []
+    },
+    "yield_inputs": {
+      "weight_of_tablets_kg": 247.5,
+      "weight_of_raw_materials_kg": 250.0,
+      "goods_received_at_start": 250.0,
+      "goods_produced": 247.5,
+      "rejects": 2.5,
+      "samples": null,
+      "returned": null
+    },
+    "packing_labelling": {
+      "pack_size": null,
+      "containers_packed": null,
+      "label_batch_no_verified": null,
+      "section_present": false
+    },
+    "post_production_review": {
+      "production": {
+        "name": null,
+        "signature_present": false,
+        "date": null
+      },
+      "quality_assurance": {
+        "name": null,
+        "signature_present": false,
+        "date": null
+      }
+    },
+    "product_release": {
+      "release_sop": null,
+      "coa_no": null,
+      "coa_date": null,
+      "dispositions": [
+        {
+          "function": "Production",
+          "sign": {
+            "name": null,
+            "signature_present": false,
+            "date": null
+          }
+        },
+        {
+          "function": "Quality Control",
+          "sign": {
+            "name": null,
+            "signature_present": false,
+            "date": null
+          }
+        },
+        {
+          "function": "Quality Assurance",
+          "sign": {
+            "name": null,
+            "signature_present": false,
+            "date": null
+          }
+        }
+      ],
+      "final_disposition": null
+    }
+  },
+  "facts_payload": [
+    {
+      "tool": "alcoa_check",
+      "tool_run_id": "tool_122d0876be",
+      "result": {
+        "passed": true,
+        "missing_fields": []
+      }
+    },
+    {
+      "tool": "mass_balance_yield",
+      "tool_run_id": "tool_25525f5a13",
+      "result": {
+        "input_qty": 250.0,
+        "output_qty": 247.5,
+        "waste_qty": 2.5,
+        "yield_pct": 99.0,
+        "unaccounted_qty": 0.0
+      }
+    }
+  ],
+  "exceptions": [],
+  "field_completeness": {
+    "expected": 79,
+    "filled": 23,
+    "missing": [
+      "document_fields.batch_header.strength",
+      "document_fields.batch_header.dosage_form",
+      "document_fields.batch_header.description.colour",
+      "document_fields.batch_header.description.shape",
+      "document_fields.batch_header.manufacturing_date",
+      "document_fields.batch_header.expiry_date",
+      "document_fields.batch_header.approx_tablet_count",
+      "document_fields.batch_header.packaging",
+      "document_fields.batch_header.storage_conditions",
+      "document_fields.mbr_control.batch_record_id",
+      "document_fields.mbr_control.revision_no",
+      "document_fields.mbr_control.effective_date",
+      "document_fields.mbr_control.total_pages",
+      "document_fields.mbr_control.prepared_by.sign.name",
+      "document_fields.mbr_control.prepared_by.sign.date",
+      "document_fields.mbr_control.approved_by.sign.name",
+      "document_fields.mbr_control.approved_by.sign.date",
+      "document_fields.issuance.issued_by_qa.name",
+      "document_fields.issuance.issued_by_qa.date",
+      "document_fields.issuance.issued_to_production.name",
+      "document_fields.issuance.issued_to_production.date",
+      "document_fields.reference_sops",
+      "document_fields.raw_materials",
+      "document_fields.equipment",
+      "document_fields.area_clearance.room",
+      "document_fields.area_clearance.logbooks_reviewed",
+      "document_fields.area_clearance.cleaning_sop_cited",
+      "document_fields.area_clearance.cleaning_complete_date",
+      "document_fields.area_clearance.equipment_logbook_checks",
+      "document_fields.area_clearance.qa_clearance_sign_affixed",
+      "document_fields.area_clearance.performed_by.name",
+      "document_fields.area_clearance.performed_by.date",
+      "document_fields.area_clearance.verified_by.name",
+      "document_fields.area_clearance.verified_by.date",
+      "document_fields.process_steps",
+      "document_fields.environmental_monitoring.required",
+      "document_fields.environmental_monitoring.readings",
+      "document_fields.in_process_controls.punches_dies_id",
+      "document_fields.in_process_controls.tablet_press_speed_no",
+      "document_fields.in_process_controls.target_weight_mg",
+      "document_fields.in_process_controls.weight_range_mg",
+      "document_fields.in_process_controls.stabilisation_discard_count",
+      "document_fields.in_process_controls.weight_checks",
+      "document_fields.yield_inputs.samples",
+      "document_fields.yield_inputs.returned",
+      "document_fields.packing_labelling.pack_size",
+      "document_fields.packing_labelling.containers_packed",
+      "document_fields.packing_labelling.label_batch_no_verified",
+      "document_fields.post_production_review.production.name",
+      "document_fields.post_production_review.production.date",
+      "document_fields.post_production_review.quality_assurance.name",
+      "document_fields.post_production_review.quality_assurance.date",
+      "document_fields.product_release.release_sop",
+      "document_fields.product_release.coa_no",
+      "document_fields.product_release.coa_date",
+      "document_fields.product_release.final_disposition"
+    ],
+    "illegible": []
+  },
+  "citations": [
+    {
+      "citation": "[ANPP_composition_dossier_liberation_de_lot | row:para:2]",
+      "doc_id": "ANPP_composition_dossier_liberation_de_lot",
+      "namespace": "2_factory_master_qms",
+      "page": null,
+      "row_id": "para:2",
+      "score": 0.3202,
+      "excerpt": "Composition du dossier de libération de lot d’un produit pharmaceutique ou d’un dispositif médical :"
+    },
+    {
+      "citation": "[ANPP_composition_dossier_liberation_de_lot | row:para:4]",
+      "doc_id": "ANPP_composition_dossier_liberation_de_lot",
+      "namespace": "2_factory_master_qms",
+      "page": null,
+      "row_id": "para:4",
+      "score": 0.2458,
+      "excerpt": "La déclaration de libération de lots doit être transmise avec le dossier suivant sous format PDF :"
+    },
+    {
+      "citation": "[ANPP_template_CA_SR_secondaire_2025 | row:para:6]",
+      "doc_id": "ANPP_template_CA_SR_secondaire_2025",
+      "namespace": "2_factory_master_qms",
+      "page": null,
+      "row_id": "para:6",
+      "score": 0.2413,
+      "excerpt": "Numéro de lot/code d’identification interne :"
+    },
+    {
+      "citation": "[ASEAN_Sample_Batch_Manufacturing_Record_Annex5 | p.1]",
+      "doc_id": "ASEAN_Sample_Batch_Manufacturing_Record_Annex5",
+      "namespace": "2_factory_master_qms",
+      "page": 1,
+      "row_id": null,
+      "score": 0.2394,
+      "excerpt": "COMPANY NAME BATCH MANUFACTURING RECORD Department : Production Title : Tongkat Ali Tablet Name Signature Page: 1 of 8 Batch Record : BMR-001 Date Revision No. : 0 Prepared by : __________________ Production Manager Effective Date : 1 Janua"
+    },
+    {
+      "citation": "[ANPP_template_CA_SR_secondaire_2025 | row:para:39]",
+      "doc_id": "ANPP_template_CA_SR_secondaire_2025",
+      "namespace": "2_factory_master_qms",
+      "page": null,
+      "row_id": "para:39",
+      "score": 0.2331,
+      "excerpt": "un standard de référence primaire officielle provenant des pharmacopées avec soumission de la déclaration de validité du lot;"
+    }
+  ],
+  "verification_passed": false,
+  "draft_markdown": "## Batch Manufacturing Record (BMR) Review Summary — PA-2026-088\n\n### 1. Batch Identification\n- **Product Name**: Paracetamol 1000mg Tablet [ANPP_composition_dossier_liberation_de_lot | row:para:2]\n- **Batch Number**: PA-2026-088 [ANPP_template_CA_SR_secondaire_2025 | row:para:6]\n- **Finished Goods Specification Reference**: PARA-1000\n- **Batch Size**: 250.0 kg [MISSING DATA - PHARMACIST INPUT REQUIRED]\n- **Manufacturing Date**: [MISSING DATA - PHARMACIST INPUT REQUIRED]\n- **Expiry Date**: [MISSING DATA - PHARMACIST INPUT REQUIRED]\n\n### 2. Mass Balance & Yield Verification\n- Input quantity (raw materials): 250.0 kg\n- Output quantity (finished tablets): 247.5 kg\n- Waste/rejects: 2.5 kg\n- Calculated yield: 99.0% [tool_25525f5a13]\n- Unaccounted quantity: 0.0 kg [tool_25525f5a13]\n- ALCOA+ compliance check passed with no missing fields [tool_122d0876be]\n\n### 3. Documentation & Controls\n- Department: Production [ASEAN_Sample_Batch_Manufacturing_Record_Annex5 | p.1]\n- Prepared by: Production Manager [ASEAN_Sample_Batch_Manufacturing_Record_Annex5 | p.1]\n- Approved by: QA Manager [ASEAN_Sample_Batch_Manufacturing_Record_Annex5 | p.1]\n- Release documentation must include official reference standard declaration per pharmacopoeial standards [ANPP_template_CA_SR_secondaire_2025 | row:para:39]\n\n### 4. Outstanding Data Requirements\nThe following fields are not populated in available inputs or facts and require pharmacist input prior to final review:\n- Strength, dosage form, physical description (colour/shape)\n- Manufacturing date, expiry date, approximate tablet count, packaging, storage conditions\n- BMR control metadata (record ID, revision, effective date, total pages)\n- Signature details (all signatories’ names, dates, signature presence)\n- Raw materials, equipment, area clearance, process steps, environmental monitoring, in-process controls, packing/labelling, post-production review, and product release fields\n\n> ⚠️ **Note**: Per ALCOA+ principles, no disposition (e.g., \"Batch Approved\" or \"Batch Released\") may be declared until all required fields are verified and documented. This summary reflects data completeness and mass balance only.",
+  "sign_off_required": true
+}

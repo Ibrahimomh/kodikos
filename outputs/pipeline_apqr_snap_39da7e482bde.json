@@ -1,0 +1,75 @@
+{
+  "schema_version": "2.0",
+  "status": "Draft Ready for QA Review",
+  "category": "Annual Product Quality Review",
+  "document_type": "APQR",
+  "snapshot_id": "snap_39da7e482bde",
+  "pipeline_id": "pipeline_apqr",
+  "output_path": "outputs/pipeline_apqr_snap_39da7e482bde.json",
+  "llm_used": true,
+  "llm_error": null,
+  "spec_records_count": 0,
+  "source_files": [],
+  "document_fields": {
+    "product_code": "IBUP-400",
+    "review_period": "2026-01 to 2026-12",
+    "test_values": [
+      99.5,
+      100.2,
+      99.8,
+      100.4,
+      99.9,
+      100.1
+    ],
+    "lsl": 95.0,
+    "usl": 105.0,
+    "mean": 99.9833,
+    "standard_deviation": 0.3189,
+    "cpk": 5.2097,
+    "alcoa_compliance_status": true,
+    "missing_alcoa_fields": [],
+    "citation_reference": "[NCI_BDP_SOP_21909_Cell_Therapy_Product_Release | p.10]"
+  },
+  "facts_payload": [
+    {
+      "tool": "alcoa_check",
+      "tool_run_id": "tool_62fb15a0bd",
+      "result": {
+        "passed": true,
+        "missing_fields": []
+      }
+    },
+    {
+      "tool": "spc_capability",
+      "tool_run_id": "tool_4902be2f7e",
+      "result": {
+        "mean": 99.9833,
+        "sd": 0.3189,
+        "cpk": 5.2097
+      }
+    }
+  ],
+  "exceptions": [],
+  "field_completeness": {
+    "expected": 11,
+    "filled": 10,
+    "missing": [
+      "document_fields.missing_alcoa_fields"
+    ],
+    "illegible": []
+  },
+  "citations": [
+    {
+      "citation": "[NCI_BDP_SOP_21909_Cell_Therapy_Product_Release | p.10]",
+      "doc_id": "NCI_BDP_SOP_21909_Cell_Therapy_Product_Release",
+      "namespace": "2_factory_master_qms",
+      "page": 10,
+      "row_id": null,
+      "score": 0.1382,
+      "excerpt": "FNLCR, BDP SOP Number: 21909 Title: Cell Therapy Product Release Page 10 of 14 Revision Number: 02 Effective Date: JUL 22 2020 Attachment 4 “Example” Product Final Release Document Product: DIN Number: Project Number: Part Number: Lot Numbe"
+    }
+  ],
+  "verification_passed": true,
+  "draft_markdown": "## APQR Summary Report — IBUP-400\n\n**Review Period:** 2026-01 to 2026-12\n\n### Analytical Performance Summary\n- Test values (n=6): [99.5, 100.2, 99.8, 100.4, 99.9, 100.1]\n- Mean: 99.9833 [spc_capability | tool_4902be2f7e]\n- Standard deviation: 0.3189 [spc_capability | tool_4902be2f7e]\n- Cpk: 5.2097 [spc_capability | tool_4902be2f7e]\n- Specification limits: LSL = 95.0, USL = 105.0\n\n### ALCOA+ Compliance Assessment\n- ALCOA+ compliance status: Passed [alcoa_check | tool_62fb15a0bd]\n- Missing ALCOA+ fields: [] [alcoa_check | tool_62fb15a0bd]\n\n### Regulatory Reference\n- This report aligns with procedural expectations for product release documentation per [NCI_BDP_SOP_21909_Cell_Therapy_Product_Release | p.10].\n\n### Pharmacist Review Notes\n- [MISSING DATA - PHARMACIST INPUT REQUIRED] Batch disposition recommendation (e.g., release, hold, reject)\n- [MISSING DATA - PHARMACIST INPUT REQUIRED] Justification for any out-of-trend observation (none observed; Cpk > 1.33 and all values within spec)\n- [MISSING DATA - PHARMACIST INPUT REQUIRED] Signature/date of Qualified Person (QP) or Designated Pharmacist",
+  "sign_off_required": true
+}

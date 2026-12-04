@@ -1,0 +1,95 @@
+{
+  "schema_version": "2.0",
+  "status": "Draft Ready for QA Review",
+  "category": "Pharmacovigilance & Recall",
+  "document_type": "RECALL",
+  "snapshot_id": "snap_3acc8903ed0f",
+  "pipeline_id": "pipeline_batch_recall",
+  "output_path": "outputs/pipeline_batch_recall_snap_3acc8903ed0f.json",
+  "llm_used": true,
+  "llm_error": null,
+  "spec_records_count": 0,
+  "source_files": [],
+  "document_fields": {
+    "recall_notice": {
+      "batch_number": "AZ-2026-003",
+      "severity_class": "Class I",
+      "linked_deviation_id": null
+    },
+    "product_details": {
+      "product_name": null,
+      "product_code": null
+    },
+    "issue_description": null,
+    "distribution_summary": {
+      "produced": 50000,
+      "in_house": 12000,
+      "returned": 36500,
+      "quarantined": 1000,
+      "destroyed": 500
+    },
+    "action_instructions": null,
+    "regulatory_notification": {
+      "authority": "ANPP",
+      "notified_at": null
+    },
+    "closure_sign_off": {
+      "qp_sign": {
+        "name": null,
+        "signature_present": false,
+        "date": null
+      }
+    }
+  },
+  "facts_payload": [
+    {
+      "tool": "alcoa_check",
+      "tool_run_id": "tool_f1e2c4d46d",
+      "result": {
+        "passed": true,
+        "missing_fields": []
+      }
+    },
+    {
+      "tool": "recall_reconciliation",
+      "tool_run_id": "tool_800fc2e33d",
+      "result": {
+        "produced": 50000.0,
+        "distributed": 38000.0,
+        "accounted": 38000.0,
+        "unrecovered": 0.0,
+        "recovery_pct": 100.0
+      }
+    }
+  ],
+  "exceptions": [],
+  "field_completeness": {
+    "expected": 17,
+    "filled": 9,
+    "missing": [
+      "document_fields.recall_notice.linked_deviation_id",
+      "document_fields.product_details.product_name",
+      "document_fields.product_details.product_code",
+      "document_fields.issue_description",
+      "document_fields.action_instructions",
+      "document_fields.regulatory_notification.notified_at",
+      "document_fields.closure_sign_off.qp_sign.name",
+      "document_fields.closure_sign_off.qp_sign.date"
+    ],
+    "illegible": []
+  },
+  "citations": [
+    {
+      "citation": "[HealthCanada_Recalls_EN | row:rec:43]",
+      "doc_id": "HealthCanada_Recalls_EN",
+      "namespace": "3_historical_case_memory",
+      "page": null,
+      "row_id": "rec:43",
+      "score": 0.2297,
+      "excerpt": "{\"NID\": \"82995\", \"Title\": \"TAVNEOS (avacopan) - Canadian Patient Transition and Market Withdrawal Plan\", \"URL\": \"https://recalls-rappels.canada.ca/en/alert-recall/tavneos-avacopan-canadian-patient-transition-and-market-withdrawal-plan\", \"Or"
+    }
+  ],
+  "verification_passed": true,
+  "draft_markdown": "## Recall Notice\n- **Batch Number**: AZ-2026-003 [HealthCanada_Recalls_EN | row:rec:43]\n- **Severity Class**: Class I [HealthCanada_Recalls_EN | row:rec:43]\n- **Linked Deviation ID**: [MISSING DATA - PHARMACIST INPUT REQUIRED]\n\n## Product Details\n- **Product Name**: [MISSING DATA - PHARMACIST INPUT REQUIRED]\n- **Product Code**: [MISSING DATA - PHARMACIST INPUT REQUIRED]\n\n## Issue Description\n[MISSING DATA - PHARMACIST INPUT REQUIRED]\n\n## Distribution Summary\n- **Produced**: 50000 units\n- **In-House Inventory**: 12000 units\n- **Returned**: 36500 units\n- **Quarantined**: 1000 units\n- **Destroyed**: 500 units\n\n## Action Instructions\n[MISSING DATA - PHARMACIST INPUT REQUIRED]\n\n## Regulatory Notification\n- **Regulatory Authority**: ANPP\n- **Notification Date**: [MISSING DATA - PHARMACIST INPUT REQUIRED]\n\n## Closure Sign-Off\n- **Qualified Person Signature**: \n  - Name: [MISSING DATA - PHARMACIST INPUT REQUIRED]\n  - Signature Present: false\n  - Date: [MISSING DATA - PHARMACIST INPUT REQUIRED]",
+  "sign_off_required": true
+}

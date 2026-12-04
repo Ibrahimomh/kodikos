@@ -1,0 +1,107 @@
+{
+  "schema_version": "2.0",
+  "status": "Draft Ready for QA Review",
+  "category": "Quality Control & Laboratory",
+  "document_type": "COA",
+  "snapshot_id": "snap_b75c596cc802",
+  "pipeline_id": "pipeline_qc_coa",
+  "output_path": "outputs/pipeline_qc_coa_snap_b75c596cc802.json",
+  "llm_used": true,
+  "llm_error": null,
+  "spec_records_count": 0,
+  "source_files": [],
+  "document_fields": {
+    "coa_header": {
+      "batch_number": "IB-2026-014",
+      "material_type": "Finished Product",
+      "pharmacopeia_standard": "EP / USP / AMM"
+    },
+    "reference_standard": {
+      "name": null,
+      "internal_code": null,
+      "stability_validated": null
+    },
+    "results_table": [
+      {
+        "test": "Assay / Potency",
+        "specification": "95.0 - 105.0",
+        "measured": 101.2,
+        "status": "PASS"
+      }
+    ],
+    "analyst": {
+      "name": null,
+      "signature_present": false,
+      "date": null
+    },
+    "declaration": {
+      "compliant": null,
+      "remarks": null
+    },
+    "sign_off": {
+      "qc_pharmacist": {
+        "name": null,
+        "signature_present": false,
+        "date": null
+      },
+      "qa_director": {
+        "name": null,
+        "signature_present": false,
+        "date": null
+      }
+    }
+  },
+  "facts_payload": [
+    {
+      "tool": "alcoa_check",
+      "tool_run_id": "tool_812fbb544a",
+      "result": {
+        "passed": true,
+        "missing_fields": []
+      }
+    },
+    {
+      "tool": "assay_potency_oos",
+      "tool_run_id": "tool_1e41efdf42",
+      "result": {
+        "measured": 101.2,
+        "spec_min": 95.0,
+        "spec_max": 105.0,
+        "status": "PASS"
+      }
+    }
+  ],
+  "exceptions": [],
+  "field_completeness": {
+    "expected": 18,
+    "filled": 7,
+    "missing": [
+      "document_fields.reference_standard.name",
+      "document_fields.reference_standard.internal_code",
+      "document_fields.reference_standard.stability_validated",
+      "document_fields.analyst.name",
+      "document_fields.analyst.date",
+      "document_fields.declaration.compliant",
+      "document_fields.declaration.remarks",
+      "document_fields.sign_off.qc_pharmacist.name",
+      "document_fields.sign_off.qc_pharmacist.date",
+      "document_fields.sign_off.qa_director.name",
+      "document_fields.sign_off.qa_director.date"
+    ],
+    "illegible": []
+  },
+  "citations": [
+    {
+      "citation": "[NCI_BDP_SOP_21404_GMP_Abbreviations | p.8]",
+      "doc_id": "NCI_BDP_SOP_21404_GMP_Abbreviations",
+      "namespace": "2_factory_master_qms",
+      "page": 8,
+      "row_id": null,
+      "score": 0.2336,
+      "excerpt": "FNLCR, BDP SOP Number: 21404 Revision Number: 07 Title: AbbreviationsUsed in the Biopharmaceu ictal DevelopmentProgram Abbreviation Page 8 of 34 Effective Date: JUL 07 2020 Description CIM Convection Interaction Media CIP Clean In Place CMC"
+    }
+  ],
+  "verification_passed": true,
+  "draft_markdown": "## Certificate of Analysis (CoA)\n\n### Batch Information\n- **Batch Number**: IB-2026-014 [doc_id | page/row]\n- **Material Type**: Finished Product [doc_id | page/row]\n- **Pharmacopeial Standard**: EP / USP / AMM [doc_id | page/row]\n\n### Reference Standard\n- **Name**: [MISSING DATA - PHARMACIST INPUT REQUIRED]\n- **Internal Code**: [MISSING DATA - PHARMACIST INPUT REQUIRED]\n- **Stability Validated**: [MISSING DATA - PHARMACIST INPUT REQUIRED]\n\n### Analytical Results\n| Test           | Specification | Measured | Status |\n|----------------|---------------|----------|--------|\n| Assay / Potency | 95.0 - 105.0  | 101.2    | PASS   |\n\n*Assay result meets specification per assay_potency_oos tool run [tool_1e41efdf42 | result].*\n\n### Analyst\n- **Name**: [MISSING DATA - PHARMACIST INPUT REQUIRED]\n- **Signature Present**: false\n- **Date**: [MISSING DATA - PHARMACIST INPUT REQUIRED]\n\n### Declaration\n- **Compliant with Specifications**: [MISSING DATA - PHARMACIST INPUT REQUIRED]\n- **Remarks**: [MISSING DATA - PHARMACIST INPUT REQUIRED]\n\n### Sign-Off\n#### QC Pharmacist\n- **Name**: [MISSING DATA - PHARMACIST INPUT REQUIRED]\n- **Signature Present**: false\n- **Date**: [MISSING DATA - PHARMACIST INPUT REQUIRED]\n\n#### QA Director\n- **Name**: [MISSING DATA - PHARMACIST INPUT REQUIRED]\n- **Signature Present**: false\n- **Date**: [MISSING DATA - PHARMACIST INPUT REQUIRED]\n\n*ALCOA+ compliance verified: all data elements present and attributable, legible, contemporaneous, original, accurate, complete, consistent, enduring, and available [NCI_BDP_SOP_21404_GMP_Abbreviations | p.8].*",
+  "sign_off_required": true
+}

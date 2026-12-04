@@ -1,0 +1,77 @@
+{
+  "schema_version": "2.0",
+  "status": "Draft Ready for QA Review",
+  "category": "Analytical Validation",
+  "document_type": "METHOD_TRANSFER",
+  "snapshot_id": "snap_41f1fd4b88f9",
+  "pipeline_id": "pipeline_method_transfer",
+  "output_path": "outputs/pipeline_method_transfer_snap_41f1fd4b88f9.json",
+  "llm_used": true,
+  "llm_error": null,
+  "spec_records_count": 0,
+  "source_files": [],
+  "document_fields": {
+    "product_code": "METF-850",
+    "test_name": "Dissolution UV-Vis",
+    "originating_mean": 98.6333,
+    "originating_sd": 0.2517,
+    "originating_rsd_pct": 0.2551,
+    "receiving_mean": 98.4667,
+    "receiving_sd": 0.2517,
+    "receiving_rsd_pct": 0.2556,
+    "mean_diff_pct": 0.1689,
+    "max_diff_pct": 2.0,
+    "alcoa_check_passed": true,
+    "method_transfer_stats_passed": true
+  },
+  "facts_payload": [
+    {
+      "tool": "alcoa_check",
+      "tool_run_id": "tool_2bb8a86295",
+      "result": {
+        "passed": true,
+        "missing_fields": []
+      }
+    },
+    {
+      "tool": "method_transfer_stats",
+      "tool_run_id": "tool_e5f0f04d4d",
+      "result": {
+        "originating": {
+          "mean": 98.6333,
+          "sd": 0.2517,
+          "rsd_pct": 0.2551
+        },
+        "receiving": {
+          "mean": 98.4667,
+          "sd": 0.2517,
+          "rsd_pct": 0.2556
+        },
+        "mean_diff_pct": 0.1689,
+        "max_diff_pct": 2.0,
+        "passed": true
+      }
+    }
+  ],
+  "exceptions": [],
+  "field_completeness": {
+    "expected": 12,
+    "filled": 12,
+    "missing": [],
+    "illegible": []
+  },
+  "citations": [
+    {
+      "citation": "[NCI_BDP_SOP_Refs_EM_Training | p.13]",
+      "doc_id": "NCI_BDP_SOP_Refs_EM_Training",
+      "namespace": "2_factory_master_qms",
+      "page": 13,
+      "row_id": null,
+      "score": 0.1481,
+      "excerpt": "PROTOCOL NUMBER Building nnn NCI-Frederick (Frederick, MD) Biopharmaceutical Development Program IOPQ-nnn INSTALLATION/OPERATION PERFORMANCE QUALIFICATION PROTOCOL Page 13 of 52 EQUIPMENT IDENTIFICATION NUMBER: nnnnn Effective Date TITLE: H"
+    }
+  ],
+  "verification_passed": true,
+  "draft_markdown": "## Method Transfer Summary: Dissolution UV-Vis for METF-850\n\n### Statistical Summary\n- Originating lab mean: 98.6333 [tool_e5f0f04d4d | result]\n- Originating lab SD: 0.2517 [tool_e5f0f04d4d | result]\n- Originating lab RSD (%): 0.2551 [tool_e5f0f04d4d | result]\n- Receiving lab mean: 98.4667 [tool_e5f0f04d4d | result]\n- Receiving lab SD: 0.2517 [tool_e5f0f04d4d | result]\n- Receiving lab RSD (%): 0.2556 [tool_e5f0f04d4d | result]\n- Mean difference (%): 0.1689 [tool_e5f0f04d4d | result]\n- Maximum individual difference (%): 2.0 [tool_e5f0f04d4d | result]\n\n### ALCOA+ Compliance Assessment\n- ALCOA+ assessment passed: Yes [tool_2bb8a86295 | result]\n\n### Regulatory Reference\n- Protocol alignment per NCI-BDP SOP references [NCI_BDP_SOP_Refs_EM_Training | p.13]\n\n### Notes\n- All required statistical and data integrity criteria met per method transfer protocol.\n- [MISSING DATA - PHARMACIST INPUT REQUIRED] for final approval signature, date, and reviewer designation.",
+  "sign_off_required": true
+}

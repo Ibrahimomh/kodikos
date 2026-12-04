@@ -1,0 +1,108 @@
+{
+  "schema_version": "2.0",
+  "status": "Draft Ready for QA Review",
+  "category": "Quality Management System",
+  "document_type": "SOP",
+  "snapshot_id": "snap_1fb1be9c3e40",
+  "pipeline_id": "pipeline_sop_authoring",
+  "output_path": "outputs/pipeline_sop_authoring_snap_1fb1be9c3e40.json",
+  "llm_used": true,
+  "llm_error": null,
+  "spec_records_count": 0,
+  "source_files": [],
+  "document_fields": {
+    "sop_header": {
+      "sop_number": null,
+      "title": "GMP Biopharmaceutical Banking & Cryopreservation",
+      "department": "Production",
+      "revision": "01",
+      "effective_date": null
+    },
+    "purpose": null,
+    "scope": null,
+    "definitions_abbreviations": [],
+    "responsibilities": [],
+    "materials_equipment": [],
+    "safety_precautions": [],
+    "procedure_steps": [],
+    "acceptance_criteria": [],
+    "documentation_records": [],
+    "references": [
+      {
+        "doc_id": "NCI_BDP_SOP_21404_GMP_Abbreviations",
+        "citation": "[NCI_BDP_SOP_21404_GMP_Abbreviations | p.1]",
+        "description": "Abbreviations Used in the Biopharmaceutical Development Program"
+      }
+    ],
+    "attachments": [],
+    "revision_history": [],
+    "approvals": {
+      "author": {
+        "name": null,
+        "signature_present": false,
+        "date": null
+      },
+      "qa_reviewer": {
+        "name": null,
+        "signature_present": false,
+        "date": null
+      },
+      "director": {
+        "name": null,
+        "signature_present": false,
+        "date": null
+      }
+    }
+  },
+  "facts_payload": [
+    {
+      "tool": "alcoa_check",
+      "tool_run_id": "tool_04bf128e36",
+      "result": {
+        "passed": true,
+        "missing_fields": []
+      }
+    }
+  ],
+  "exceptions": [],
+  "field_completeness": {
+    "expected": 26,
+    "filled": 7,
+    "missing": [
+      "document_fields.sop_header.sop_number",
+      "document_fields.sop_header.effective_date",
+      "document_fields.purpose",
+      "document_fields.scope",
+      "document_fields.definitions_abbreviations",
+      "document_fields.responsibilities",
+      "document_fields.materials_equipment",
+      "document_fields.safety_precautions",
+      "document_fields.procedure_steps",
+      "document_fields.acceptance_criteria",
+      "document_fields.documentation_records",
+      "document_fields.attachments",
+      "document_fields.revision_history",
+      "document_fields.approvals.author.name",
+      "document_fields.approvals.author.date",
+      "document_fields.approvals.qa_reviewer.name",
+      "document_fields.approvals.qa_reviewer.date",
+      "document_fields.approvals.director.name",
+      "document_fields.approvals.director.date"
+    ],
+    "illegible": []
+  },
+  "citations": [
+    {
+      "citation": "[NCI_BDP_SOP_21404_GMP_Abbreviations | p.1]",
+      "doc_id": "NCI_BDP_SOP_21404_GMP_Abbreviations",
+      "namespace": "2_factory_master_qms",
+      "page": 1,
+      "row_id": null,
+      "score": 0.2756,
+      "excerpt": "Frederick National Laboratory for Cancer Research, Frederick, MD Standard Operating Procedure Biopharmaceutical Development Program Title: Abbreviations Used in the Biopharmaceutical Development Program SOP Number: 21404 Supersedes: Revisio"
+    }
+  ],
+  "verification_passed": true,
+  "draft_markdown": "## Standard Operating Procedure\n\n**SOP Number:** [MISSING DATA - PHARMACIST INPUT REQUIRED]\n**Title:** GMP Biopharmaceutical Banking & Cryopreservation\n**Department:** Production\n**Revision:** 01\n**Effective Date:** [MISSING DATA - PHARMACIST INPUT REQUIRED]\n\n### Purpose\n[MISSING DATA - PHARMACIST INPUT REQUIRED]\n\n### Scope\n[MISSING DATA - PHARMACIST INPUT REQUIRED]\n\n### Definitions and Abbreviations\n- Abbreviations used in this SOP conform to those defined in [NCI_BDP_SOP_21404_GMP_Abbreviations | p.1].\n\n### Responsibilities\n[MISSING DATA - PHARMACIST INPUT REQUIRED]\n\n### Materials and Equipment\n[MISSING DATA - PHARMACIST INPUT REQUIRED]\n\n### Safety Precautions\n[MISSING DATA - PHARMACIST INPUT REQUIRED]\n\n### Procedure Steps\n[MISSING DATA - PHARMACIST INPUT REQUIRED]\n\n### Acceptance Criteria\n[MISSING DATA - PHARMACIST INPUT REQUIRED]\n\n### Documentation and Records\n[MISSING DATA - PHARMACIST INPUT REQUIRED]\n\n### References\n- [NCI_BDP_SOP_21404_GMP_Abbreviations | p.1]: Abbreviations Used in the Biopharmaceutical Development Program\n\n### Attachments\n[MISSING DATA - PHARMACIST INPUT REQUIRED]\n\n### Revision History\n[MISSING DATA - PHARMACIST INPUT REQUIRED]\n\n### Approvals\n| Role | Name | Signature Present | Date |\n|------|------|-------------------|------|\n| Author | [MISSING DATA - PHARMACIST INPUT REQUIRED] | No | [MISSING DATA - PHARMACIST INPUT REQUIRED] |\n| QA Reviewer | [MISSING DATA - PHARMACIST INPUT REQUIRED] | No | [MISSING DATA - PHARMACIST INPUT REQUIRED] |\n| Director | [MISSING DATA - PHARMACIST INPUT REQUIRED] | No | [MISSING DATA - PHARMACIST INPUT REQUIRED] |",
+  "sign_off_required": true
+}
